@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.0.0] - 2026-11-29
+### Changed
+- About-the-Product and About-the-Team players show the final videos of the TB2 (US49).
+
 ## [1.2.0] - 2026-11-15
 ### Added
 - About-the-Product and About-the-Team videos in their players (US49).
